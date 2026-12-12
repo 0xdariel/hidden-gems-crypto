@@ -221,6 +221,7 @@
 | [DefiLlama Airdrops](https://defillama.com/airdrops) | Potential airdrop tracker | Daily |
 | [earni.fi](https://earni.fi) | Check claimable airdrops for your wallet | Real-time |
 | [Airdrops.io](https://airdrops.io) | Active airdrop listings | Daily |
+| [Airdrop Intelligence](https://airdropintelligence.xyz) | 98 airdrops and points programs, each with an expected-value score and sourced inputs | Daily |
 | [Galxe](https://galxe.com) | Web3 credential platform, quests | Real-time |
 | [Layer3](https://layer3.xyz) | Web3 quests & rewards | Real-time |
 | [QuestN](https://questn.com) | Community quests | Real-time |
